@@ -1,0 +1,144 @@
+GPSS World Simulation Report - workshop-optimized.2.1
+
+
+                   Thursday, December 10, 2026 09:18:44  
+
+           START TIME           END TIME  BLOCKS  FACILITIES  STORAGES
+                0.000         840000.000    47        1          2
+
+
+              NAME                       VALUE  
+          ARRIVEDONE                  10019.000
+          ARRIVEDTWO                  10015.000
+          CLOCKSTOP                      46.000
+          DISPATCH                        9.000
+          DONEONE                        42.000
+          DONETWO                        44.000
+          ENTERONE                       14.000
+          ENTERTWO                       25.000
+          FINALTIME                   10005.000
+          GAP                         10000.000
+          JOB                         10010.000
+          KIND                        10001.000
+          MACHINEB                    10017.000
+          MAKEPART                        4.000
+          PARTKIND                    10014.000
+          PARTSPENDING                10011.000
+          POOLA                       10006.000
+          POOLC                       10007.000
+          QUEUEA                      10020.000
+          QUEUEB                      10016.000
+          QUEUEC                      10018.000
+          REWORKONE                   10021.000
+          REWORKTWO                   10022.000
+          SERVICEINDEX                10012.000
+          STAYONE                     10008.000
+          STAYTWO                     10009.000
+          TRIESPENDING                10013.000
+          VISITCOUNT                  10003.000
+          VISITFIRST                  10002.000
+          VISITTIME                   10004.000
+          WAITA                          15.000
+          WAITB                          26.000
+          WAITC                          36.000
+
+
+ LABEL              LOC  BLOCK TYPE     ENTRY COUNT CURRENT COUNT RETRY
+                    1    GENERATE             1             0       0
+                    2    ASSIGN               1             0       0
+                    3    ASSIGN               1             0       0
+MAKEPART            4    ASSIGN             121             0       0
+                    5    ADVANCE            121             0       0
+                    6    SPLIT              121             0       0
+                    7    LOOP               121             0       0
+                    8    TERMINATE            1             0       0
+DISPATCH            9    MARK               121             0       0
+                   10    ASSIGN             121             0       0
+                   11    ASSIGN             121             0       0
+                   12    ASSIGN             121             0       0
+                   13    TEST               121             0       0
+ENTERONE           14    SAVEVALUE           72             0       0
+WAITA              15    QUEUE               78             0       0
+                   16    ENTER               78             0       0
+                   17    DEPART              78             0       0
+                   18    ADVANCE             78             1       0
+                   19    LEAVE               77             0       0
+                   20    TEST                77             0       0
+                   21    SAVEVALUE            6             0       0
+                   22    ASSIGN               6             0       0
+                   23    ASSIGN               6             0       0
+                   24    TRANSFER             6             0       0
+ENTERTWO           25    SAVEVALUE           49             0       0
+WAITB              26    QUEUE               52             0       0
+                   27    SEIZE               52             0       0
+                   28    DEPART              52             0       0
+                   29    ADVANCE             52             1       0
+                   30    RELEASE             51             0       0
+                   31    TEST                51             0       0
+                   32    SAVEVALUE            3             0       0
+                   33    ASSIGN               3             0       0
+                   34    ASSIGN               3             0       0
+                   35    TRANSFER             3             0       0
+WAITC              36    QUEUE              119             0       0
+                   37    ENTER              119             0       0
+                   38    DEPART             119             0       0
+                   39    ADVANCE            119             1       0
+                   40    LEAVE              118             0       0
+                   41    TEST               118             0       0
+DONEONE            42    TABULATE            70             0       0
+                   43    TERMINATE           70             0       0
+DONETWO            44    TABULATE            48             0       0
+                   45    TERMINATE           48             0       0
+CLOCKSTOP          46    GENERATE             1             0       0
+                   47    TERMINATE            1             0       0
+
+
+FACILITY         ENTRIES  UTIL.   AVE. TIME AVAIL. OWNER PEND INTER RETRY DELAY
+ MACHINEB            52    0.409    6603.000  1      122    0    0     0      0
+
+
+QUEUE              MAX CONT. ENTRY ENTRY(0) AVE.CONT. AVE.TIME   AVE.(-0) RETRY
+ QUEUEB              2    0     52     42     0.028    459.250   2388.100   0
+ QUEUEC              3    0    119    109     0.031    219.067   2606.900   0
+ QUEUEA              3    0     78     58     0.148   1588.526   6195.250   0
+
+
+STORAGE            CAP. REM. MIN. MAX.  ENTRIES AVL.  AVE.C. UTIL. RETRY DELAY
+ POOLA               2    1   0     2       78   1    1.297  0.649    0    0
+ POOLC               2    1   0     2      119   1    0.788  0.394    0    0
+
+
+TABLE              MEAN    STD.DEV.       RANGE           RETRY FREQUENCY CUM.%
+ STAYONE        22896.071 11433.381                           0
+                                       _  -    40000.000            66    94.29
+                               40000.000  -    80000.000             4   100.00
+ STAYTWO        13076.646 5229.570                           0
+                                       _  -    40000.000            48   100.00
+
+
+SAVEVALUE               RETRY       VALUE
+ ARRIVEDTWO               0         49.000                            
+ ARRIVEDONE               0         72.000                            
+ REWORKONE                0          6.000                            
+ REWORKTWO                0          3.000                            
+
+
+FEC XN   PRI         BDT      ASSEM  CURRENT  NEXT  PARAMETER    VALUE
+   119    0      841299.000      1     39     40
+                                                    JOB         117.000
+                                                    TRIESPENDING     1.000
+                                                    SERVICEINDEX   126.000
+                                                    PARTKIND      1.000
+                                                    PARTSPENDING     5.000
+   123    0      842204.000      1     18     19
+                                                    SERVICEINDEX   130.000
+                                                    PARTKIND      1.000
+                                                    JOB         121.000
+                                                    TRIESPENDING     1.000
+                                                    PARTSPENDING     1.000
+   122    0      847138.000      1     29     30
+                                                    SERVICEINDEX   129.000
+                                                    PARTKIND      2.000
+                                                    JOB         120.000
+                                                    TRIESPENDING     1.000
+                                                    PARTSPENDING     2.000
